@@ -5123,3 +5123,5 @@
 {"date": "2026-12-26", "ts": 1798235156, "key": "SHOP", "name": "ショピファイ", "bucket": "top5", "horizon": 21, "price": 179.99, "pred": 0.015981526359024542, "prob": 0.5370116362513285, "rank": 5, "due": 1800827156, "actual": null}
 {"date": "2026-12-26", "ts": 1798235156, "key": "4901.T", "name": "富士フイルムホールディングス", "bucket": "category", "horizon": 21, "price": 4280.0, "pred": 0.00921790581683408, "prob": 0.5294755654156652, "rank": 3, "due": 1800827156, "actual": null}
 {"date": "2026-12-26", "ts": 1798235156, "key": "XRPUSDT", "name": "リップル", "bucket": "category", "horizon": 21, "price": 0.8189, "pred": 0.01732043709432569, "prob": 0.5523899286387505, "rank": 2, "due": 1800827156, "actual": null}
+{"date": "2026-12-26", "ts": 1798252967, "key": "9432.T", "name": "NTT", "bucket": "category", "horizon": 21, "price": 182.5, "pred": 0.004541863222693047, "prob": 0.5461197211499683, "rank": 3, "due": 1800844967, "actual": null}
+{"date": "2026-12-26", "ts": 1798252967, "key": "AVAXUSDT", "name": "アバランチ", "bucket": "category", "horizon": 21, "price": 5.9769, "pred": 0.01635566858572297, "prob": 0.5523899286387505, "rank": 2, "due": 1800844967, "actual": null}
